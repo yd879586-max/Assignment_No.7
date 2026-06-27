@@ -1,0 +1,16 @@
+Student_ID,Gender,City,Study_Hours,Attendance,Marks,Passed
+101,Male,Pune,5,90,85,1
+102,Female,Mumbai,4,85,78,0
+103,Male,Nashik,6,95,92,1
+104,Female,Pune,2,88,75,1
+105,Male,Mumbai,3,70,60,1
+106,Female,Nashik,7,98,96,0
+107,Male,Pune,2,65,55,1
+108,Female,Mumbai,5,44,80,0
+109,Male,Nashik,4,82,72,0
+110,Female,Pune,3,75,68,1
+111,Male,Mumbai,8,99,98,0
+112,Female,Nashik,6,92,89,0
+113,Male,Pune,2,80,70,1
+114,Female,Mumbai,2,60,50,0
+115,Male,Nashik,5,87,10,0
